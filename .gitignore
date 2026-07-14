@@ -1,0 +1,5 @@
+# Tizen-Build-Artefakte
+.buildResult/
+*.wgt
+.sign/
+.rds_delta/

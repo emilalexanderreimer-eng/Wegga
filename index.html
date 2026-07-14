@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no"/>
+    <title>Wegga Wecker</title>
+    <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+    <!-- Startbildschirm: Weckzeit einstellen und Wecker scharf schalten -->
+    <section id="screen-home" class="screen">
+        <p class="label">Wecken nach dem Einschlafen in</p>
+        <div class="duration-row">
+            <button class="round-btn" id="btn-minus">&#8722;</button>
+            <p class="duration" id="duration-text">8 Std 0 Min</p>
+            <button class="round-btn" id="btn-plus">+</button>
+        </div>
+        <p class="hint">Auch mit der L&uuml;nette einstellbar</p>
+        <button class="main-btn" id="btn-arm">Aktivieren</button>
+    </section>
+
+    <!-- Beobachtung: warten, bis der Schlafmonitor das Einschlafen erkennt -->
+    <section id="screen-monitoring" class="screen hidden">
+        <div class="pulse"></div>
+        <p class="label">Ich warte darauf,<br/>dass du einschl&auml;fst &hellip;</p>
+        <p class="hint" id="monitoring-since"></p>
+        <button class="main-btn cancel" id="btn-cancel-monitoring">Abbrechen</button>
+    </section>
+
+    <!-- Wecker geplant: Einschlafzeit erkannt, Alarm steht -->
+    <section id="screen-scheduled" class="screen hidden">
+        <p class="label">Eingeschlafen um</p>
+        <p class="big-time" id="sleep-onset-text">--:--</p>
+        <p class="label">Wecker klingelt um</p>
+        <p class="big-time accent" id="alarm-time-text">--:--</p>
+        <button class="main-btn cancel" id="btn-cancel-scheduled">Abbrechen</button>
+    </section>
+
+    <!-- Alarm klingelt -->
+    <section id="screen-ringing" class="screen hidden">
+        <p class="wake-title">Aufwachen!</p>
+        <p class="hint" id="ringing-info"></p>
+        <button class="main-btn stop" id="btn-stop">Stopp</button>
+    </section>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

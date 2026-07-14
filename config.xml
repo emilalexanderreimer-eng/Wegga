@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<widget xmlns:tizen="http://tizen.org/ns/widgets" xmlns="http://www.w3.org/ns/widgets" id="http://wegga.example/WeggaWecker" version="1.0.0" viewmodes="maximized">
+    <tizen:application id="WeggaWeck1.WeggaWecker" package="WeggaWeck1" required_version="4.0"/>
+    <content src="index.html"/>
+    <feature name="http://tizen.org/feature/screen.shape.circle"/>
+    <icon src="icon.png"/>
+    <name>Wegga Wecker</name>
+    <tizen:privilege name="http://tizen.org/privilege/healthinfo"/>
+    <tizen:privilege name="http://tizen.org/privilege/alarm"/>
+    <tizen:privilege name="http://tizen.org/privilege/power"/>
+    <tizen:privilege name="http://tizen.org/privilege/application.launch"/>
+    <tizen:setting background-support="enable" encryption="disable" hwkey-event="enable"/>
+    <tizen:background-category value="sensor"/>
+    <tizen:profile name="wearable"/>
+</widget>
